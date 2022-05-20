@@ -27,13 +27,13 @@ As a dog owner, I want to be able to see all the possible candidates for my dog,
 
 
 
-* The Profile Card Deck is near identical to those found in modern dating apps. 
--The best way to visualize the deck is as a simple playing card deck, where each card is an individual user's profile containing their 
- photos, name, location, age, and biography. 
-* On the profile Card Deck are four buttons. A left arrow, right arrow, like(heart), and uninterested(indifferent face).
+* The Profile Card Deck is near identical to those found in modern dating apps. The best way to visualize the deck is as a simple playing card deck, where each card is an individual user's profile containing their photos, name, location, age, and biography. 
+* On the profile Card Deck are four buttons. A left arrow, right arrow, Like(heart), and Uninterested/Unlike(indifferent face).
 
 
-* As a user, I may view each profile one by one by clicking on the left and right arrows. This feature is unique to Tumble.
-* As a user, I may indicate my preference towards another particular user through clicking the like button. When I click the like button, I will be moved to the next profile moving right, just as if I had clicked the right arrow button. The same visual result is true for the indifferent face, but the core functionalities affect the nature of the deck, and future dependencies:
+As a user, I may view each profile one by one by clicking on the left and right arrows. This feature is unique to Tumble.
+As a user, I may indicate my preference towards another particular user through clicking the like button. When I click the like button, I will be moved to the next profile moving right, just as if I had clicked the right arrow button. The same visual result is true for the indifferent face, but the core functionalities affect the nature of MY profile deck and the ability to create a "Match":
+   * If the 'Like' button is clicked, I will not see that specific user's profile card in the deck, because, as a user, I've already seen
+
 
 

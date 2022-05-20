@@ -10,8 +10,8 @@
 ###  READ/UPDATE
 * As either a dog owner or dog seeker, I can view my profile through clicking on the 'My Profile' button in the left sidebar. 
 * I may add up to 6 profile images. I can also update my location, age, biography, and whether or not I am in search of dogs or dog owners for my dog.
-**To add profile images, I will click on the 'Upload Photo' button above my general profile information.
-**To edit any of my mutable profile fields, I can click on the 'Edit Profile' button below my general information. 
+** To add profile images, I will click on the 'Upload Photo' button above my general profile information.
+** To edit any of my mutable profile fields, I can click on the 'Edit Profile' button below my general information. 
 
 ***
 ###  DELETE

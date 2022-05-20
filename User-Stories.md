@@ -3,8 +3,8 @@
 ###  CREATE
 * As a user, I can create an account as either a dog owner or dog seeker. Signing up as a dog owner carries the intended implication that I am putting my dog up for adoption, selling puppies, etc., while signing up for a dog seeker indicates I am in search of a dog.
 * As a dog owner, during sign up, I can verify that I am a dog owner. As a dog seeker, I do not indicate that I am a dog owner.
-* Upon sign up, I may put in an age for either myself, as a dog seeker, or for my dog, as a dog owner. 
-``-These two features are similar to those of modern dating apps where users typically select what they are in search of (men/women/anyone) along with their age. (Location is also included in Tumble, but as an optional field that may be configured after sign up.)
+* Upon sign up, I may put in an age for either myself, as a dog seeker, or for my dog, as a dog owner.
+> These two features are similar to those of modern dating apps where users typically select what they are in search of (men/women/anyone) along with their age. (Location is also included in Tumble, but as an optional field that may be configured after sign up.)
 
 ***
 ###  READ/UPDATE

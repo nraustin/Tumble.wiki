@@ -33,7 +33,30 @@ As a dog owner, I want to be able to see all the possible candidates for my dog,
 
 As a user, I may view each profile one by one by clicking on the left and right arrows. This feature is unique to Tumble.
 As a user, I may indicate my preference towards another particular user through clicking the like button. When I click the like button, I will be moved to the next profile moving right, just as if I had clicked the right arrow button. The same visual result is true for the indifferent face, but the core functionalities affect the nature of MY profile deck and the ability to create a "Match":
-   * If the 'Like' button is clicked, I will not see that specific user's profile card in the deck, because, as a user, I've already seen
+   * If the 'Like' button is clicked, I will not see that specific user's profile card in the deck, because, as a user, I've already made
+   my decision as to whether or not I like that user. 
+   * The same is true for the 'No Thanks' button.
+
+***
+### READ/UPDATE
+
+If another user likes my profile after I have like theirs, or vice versa, a 'Match' will be created. A 'Match' is simply a direct messaging room made so that both I and the user I liked can get to know each other better. In the context of Tumble, it would be to try and discern if the dog seeker is a good fit for the dog, and if the dog is a good fit for the dog seeker. 
+
+***
+### DELETE
+
+For any reason, I may 'Unmatch' from a user, and delete my direct message channel with them. Because I have already had my experience and formulated my opinion of that user, I will not see them in my profile deck ever again. The same is true for the user I matched with. 
+
+# Messages
+***
+### CREATE
+Upon a successful match, I will be able to navigate to the chatroom through clicking either the 'Matches' tab, then, the specific user I matched with, or, by clicking their icon on the sidebar.
+   * I can send a message to the user, where that user will receive it on their end.
+### READ/UPDATE
+   * I, and my match, can read all the messages in the room. We can also edit our messages at anytime through hovering over an individual message and clicking the edit icons. I cannot edit the other user's messages.
+### DELETE
+   * I, and my match, can also delete any of our messages while we are in the chatroom. I can only delete my messages. I do so through hovering over an individual message, the same way I would edit a specific message.
+
 
 
 
